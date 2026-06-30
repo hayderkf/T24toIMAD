@@ -1,0 +1,24 @@
+# ===== أسرار — يُمنع رفعها نهائياً =====
+.env
+.env.*
+!.env.example
+deploy.sh
+setup_project.sh
+test_users.js
+
+# ===== التبعيات =====
+node_modules/
+
+# ===== ملفات مؤقتة/رفوعات/نسخ احتياطية =====
+uploads/*
+!uploads/.gitkeep
+*.zip
+*_BAK*.js
+*_BAK.js
+_*.js
+
+# ===== نظام/محرر =====
+.DS_Store
+.idea/
+*.log
+npm-debug.log*

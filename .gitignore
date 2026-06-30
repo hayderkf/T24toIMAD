@@ -1,0 +1,22 @@
+# ===== monorepo: ضمّ المشروعين فقط، وتجاهل كل ما عداهما في هذا المجلد =====
+/*
+!/.gitignore
+!/README.md
+!/T24Connect/
+!/SERT24CONECT/
+
+# ===== حماية مزدوجة: لا تتبّع أي أسرار/مجلدات ثقيلة أينما كانت =====
+**/.env
+**/.env.*
+!**/.env.example
+**/deploy.sh
+**/setup_project.sh
+**/test_users.js
+**/node_modules/
+**/build/
+**/.dart_tool/
+**/uploads/*
+!**/uploads/.gitkeep
+*.zip
+**/.DS_Store
+**/*.log
